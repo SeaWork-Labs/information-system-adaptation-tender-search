@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: 信息系统适配改造招投标商机搜索
+display_name_en: Information System Adaptation Tender Search
+short_description: 信息系统适配改造商机查询与原文核验
+description: 查询信息系统适配改造招投标线索，区分独立适配、综合建设及软硬件采购，按需核验改造范围与公告原文。
+default_prompt: 使用 $information-system-adaptation-tender-search 查询信息系统适配改造招投标商机，并说明来源与待核验事项。
+examples_zh:
+- 查询近30天信息系统适配改造招投标商机，先展示第一页并说明待核验事项。
+- 核验我提供的信息系统适配改造公告，整理适配对象、技术环境、交付范围、期限和资格要求。
+- 分析信息系统适配改造招中标情况，说明样本覆盖、采购范围和金额口径。
+examples_en:
+- Find recent information system adaptation tenders, starting with page one and noting
+  unverified details.
+- Review my information system adaptation notice for target systems, technical environment,
+  deliverables, timing and eligibility requirements.
+- Analyze information system adaptation tenders and awards, explaining sample coverage,
+  scope and amount definitions.
+interface:
+  display_name: 信息系统适配改造招投标商机搜索
+  short_description: 信息系统适配改造商机查询与原文核验
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $information-system-adaptation-tender-search 查询信息系统适配改造招投标商机，并说明来源与待核验事项。
